@@ -5,3 +5,5 @@ __pycache__/
 .env
 
 02_Dataset/
+
+05_Models/

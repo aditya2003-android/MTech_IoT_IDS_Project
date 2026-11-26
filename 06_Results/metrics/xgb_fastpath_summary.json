@@ -1,0 +1,98 @@
+{
+  "8cat": {
+    "task": "8cat",
+    "num_classes": 8,
+    "best_iteration": 399,
+    "train_seconds": 403.81,
+    "test_accuracy": 0.84914,
+    "test_macro_f1": 0.74034,
+    "test_weighted_f1": 0.85362,
+    "test_macro_precision": 0.73767,
+    "test_macro_recall": 0.74957,
+    "latency": {
+      "single_flow_mean_ms": 2.5404,
+      "single_flow_p95_ms": 2.9965,
+      "batch64_per_flow_mean_ms": 0.1845,
+      "batch64_throughput_flows_per_sec": 5420.1
+    },
+    "model_path": "05_Models\\xgb_fastpath_8cat.json",
+    "report_path": "06_Results\\metrics\\xgb_8cat_classification_report.csv"
+  },
+  "34class": {
+    "task": "34class",
+    "num_classes": 34,
+    "best_iteration": 399,
+    "train_seconds": 1858.09,
+    "test_accuracy": 0.76679,
+    "test_macro_f1": 0.64897,
+    "test_weighted_f1": 0.76132,
+    "test_macro_precision": 0.65854,
+    "test_macro_recall": 0.64979,
+    "latency": {
+      "single_flow_mean_ms": 11.1278,
+      "single_flow_p95_ms": 12.459,
+      "batch64_per_flow_mean_ms": 0.8089,
+      "batch64_throughput_flows_per_sec": 1236.2
+    },
+    "model_path": "05_Models\\xgb_fastpath_34class.json",
+    "report_path": "06_Results\\metrics\\xgb_34class_classification_report.csv",
+    "minority_classes": [
+      {
+        "Class": "DICTIONARYBRUTEFORCE",
+        "Support": 1879,
+        "Precision": 0.4784,
+        "Recall": 0.4417,
+        "F1-Score": 0.4593
+      },
+      {
+        "Class": "BROWSERHIJACKING",
+        "Support": 844,
+        "Precision": 0.419,
+        "Recall": 0.3863,
+        "F1-Score": 0.402
+      },
+      {
+        "Class": "COMMANDINJECTION",
+        "Support": 775,
+        "Precision": 0.3808,
+        "Recall": 0.3794,
+        "F1-Score": 0.3801
+      },
+      {
+        "Class": "SQLINJECTION",
+        "Support": 753,
+        "Precision": 0.2906,
+        "Recall": 0.0903,
+        "F1-Score": 0.1378
+      },
+      {
+        "Class": "XSS",
+        "Support": 556,
+        "Precision": 0.1409,
+        "Recall": 0.1709,
+        "F1-Score": 0.1545
+      },
+      {
+        "Class": "BACKDOOR_MALWARE",
+        "Support": 461,
+        "Precision": 0.1685,
+        "Recall": 0.167,
+        "F1-Score": 0.1678
+      },
+      {
+        "Class": "RECON-PINGSWEEP",
+        "Support": 324,
+        "Precision": 0.1707,
+        "Recall": 0.1296,
+        "F1-Score": 0.1474
+      },
+      {
+        "Class": "UPLOADING_ATTACK",
+        "Support": 179,
+        "Precision": 0.1016,
+        "Recall": 0.0726,
+        "F1-Score": 0.0847
+      }
+    ]
+  }
+}
