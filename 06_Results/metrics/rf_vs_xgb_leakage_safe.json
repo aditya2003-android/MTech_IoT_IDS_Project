@@ -1,0 +1,194 @@
+{
+  "rf_8cat": {
+    "model": "rf",
+    "task": "8cat",
+    "num_classes": 8,
+    "train_seconds": 54.5,
+    "test_accuracy": 0.81853,
+    "test_macro_f1": 0.71071,
+    "test_weighted_f1": 0.82836,
+    "test_macro_precision": 0.70951,
+    "test_macro_recall": 0.73833,
+    "benign_fpr": 0.23428,
+    "latency": {
+      "single_flow_mean_ms": 21.8449,
+      "single_flow_p95_ms": 29.184,
+      "batch64_per_flow_mean_ms": 0.4047,
+      "batch64_throughput_flows_per_sec": 2471.1
+    },
+    "report_path": "06_Results\\metrics\\ls_rf_8cat_report.csv"
+  },
+  "xgb_8cat": {
+    "model": "xgb",
+    "task": "8cat",
+    "num_classes": 8,
+    "train_seconds": 397.87,
+    "test_accuracy": 0.84884,
+    "test_macro_f1": 0.74086,
+    "test_weighted_f1": 0.85328,
+    "test_macro_precision": 0.73842,
+    "test_macro_recall": 0.74972,
+    "benign_fpr": 0.25207,
+    "latency": {
+      "single_flow_mean_ms": 1.8407,
+      "single_flow_p95_ms": 2.181,
+      "batch64_per_flow_mean_ms": 0.168,
+      "batch64_throughput_flows_per_sec": 5953.6
+    },
+    "report_path": "06_Results\\metrics\\ls_xgb_8cat_report.csv"
+  },
+  "rf_34class": {
+    "model": "rf",
+    "task": "34class",
+    "num_classes": 34,
+    "train_seconds": 73.08,
+    "test_accuracy": 0.7476,
+    "test_macro_f1": 0.61752,
+    "test_weighted_f1": 0.74395,
+    "test_macro_precision": 0.62097,
+    "test_macro_recall": 0.63545,
+    "benign_fpr": 0.28497,
+    "latency": {
+      "single_flow_mean_ms": 20.9332,
+      "single_flow_p95_ms": 28.2936,
+      "batch64_per_flow_mean_ms": 0.4046,
+      "batch64_throughput_flows_per_sec": 2471.3
+    },
+    "report_path": "06_Results\\metrics\\ls_rf_34class_report.csv",
+    "minority_classes": [
+      {
+        "Class": "DICTIONARYBRUTEFORCE",
+        "Support": 1889,
+        "Precision": 0.2576,
+        "Recall": 0.4516,
+        "F1-Score": 0.3281
+      },
+      {
+        "Class": "BROWSERHIJACKING",
+        "Support": 839,
+        "Precision": 0.2612,
+        "Recall": 0.3945,
+        "F1-Score": 0.3143
+      },
+      {
+        "Class": "COMMANDINJECTION",
+        "Support": 755,
+        "Precision": 0.2516,
+        "Recall": 0.3126,
+        "F1-Score": 0.2788
+      },
+      {
+        "Class": "SQLINJECTION",
+        "Support": 766,
+        "Precision": 0.0732,
+        "Recall": 0.1057,
+        "F1-Score": 0.0865
+      },
+      {
+        "Class": "XSS",
+        "Support": 572,
+        "Precision": 0.0448,
+        "Recall": 0.2675,
+        "F1-Score": 0.0768
+      },
+      {
+        "Class": "BACKDOOR_MALWARE",
+        "Support": 441,
+        "Precision": 0.0732,
+        "Recall": 0.1406,
+        "F1-Score": 0.0963
+      },
+      {
+        "Class": "RECON-PINGSWEEP",
+        "Support": 302,
+        "Precision": 0.0787,
+        "Recall": 0.1225,
+        "F1-Score": 0.0959
+      },
+      {
+        "Class": "UPLOADING_ATTACK",
+        "Support": 194,
+        "Precision": 0.0342,
+        "Recall": 0.0464,
+        "F1-Score": 0.0394
+      }
+    ]
+  },
+  "xgb_34class": {
+    "model": "xgb",
+    "task": "34class",
+    "num_classes": 34,
+    "train_seconds": 1865.83,
+    "test_accuracy": 0.76504,
+    "test_macro_f1": 0.64643,
+    "test_weighted_f1": 0.75949,
+    "test_macro_precision": 0.65494,
+    "test_macro_recall": 0.64823,
+    "benign_fpr": 0.25993,
+    "latency": {
+      "single_flow_mean_ms": 10.7534,
+      "single_flow_p95_ms": 11.3887,
+      "batch64_per_flow_mean_ms": 0.7154,
+      "batch64_throughput_flows_per_sec": 1397.9
+    },
+    "report_path": "06_Results\\metrics\\ls_xgb_34class_report.csv",
+    "minority_classes": [
+      {
+        "Class": "DICTIONARYBRUTEFORCE",
+        "Support": 1889,
+        "Precision": 0.4824,
+        "Recall": 0.4489,
+        "F1-Score": 0.465
+      },
+      {
+        "Class": "BROWSERHIJACKING",
+        "Support": 839,
+        "Precision": 0.4188,
+        "Recall": 0.4088,
+        "F1-Score": 0.4138
+      },
+      {
+        "Class": "COMMANDINJECTION",
+        "Support": 755,
+        "Precision": 0.3414,
+        "Recall": 0.3536,
+        "F1-Score": 0.3474
+      },
+      {
+        "Class": "SQLINJECTION",
+        "Support": 766,
+        "Precision": 0.2807,
+        "Recall": 0.0836,
+        "F1-Score": 0.1288
+      },
+      {
+        "Class": "XSS",
+        "Support": 572,
+        "Precision": 0.1286,
+        "Recall": 0.1469,
+        "F1-Score": 0.1371
+      },
+      {
+        "Class": "BACKDOOR_MALWARE",
+        "Support": 441,
+        "Precision": 0.1523,
+        "Recall": 0.1519,
+        "F1-Score": 0.1521
+      },
+      {
+        "Class": "RECON-PINGSWEEP",
+        "Support": 302,
+        "Precision": 0.1224,
+        "Recall": 0.1192,
+        "F1-Score": 0.1208
+      },
+      {
+        "Class": "UPLOADING_ATTACK",
+        "Support": 194,
+        "Precision": 0.1288,
+        "Recall": 0.0876,
+        "F1-Score": 0.1043
+      }
+    ]
+  }
+}

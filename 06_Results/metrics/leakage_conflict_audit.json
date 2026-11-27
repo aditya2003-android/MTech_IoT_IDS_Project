@@ -1,0 +1,13 @@
+{
+  "total_sampled_rows": 2429967,
+  "unique_feature_vectors": 2054703,
+  "exact_duplicate_rows": 375264,
+  "duplicate_rate_pct": 15.44,
+  "val_rows_matching_train_features": 67591,
+  "val_leakage_pct": 18.54,
+  "test_rows_matching_train_features": 67466,
+  "test_leakage_pct": 18.51,
+  "unique_hashes_with_conflicting_labels": 43707,
+  "total_rows_involved_in_label_conflicts": 263677,
+  "elapsed_seconds": 4.7
+}

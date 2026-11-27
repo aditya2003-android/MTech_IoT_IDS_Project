@@ -1,0 +1,66 @@
+{
+  "experiment_a": {
+    "protocol": "Experiment A: Strict Open-Set",
+    "held_out_classes": [
+      "RECON-PINGSWEEP",
+      "RECON-PORTSCAN",
+      "SQLINJECTION",
+      "XSS"
+    ],
+    "indexed_records": 218556,
+    "val_selected_tau": 0.65,
+    "unknown_detection_recall_cls_only_pct": 53.55,
+    "unknown_detection_recall_ev_aware_pct": 70.68,
+    "unknown_detection_precision_pct": 6.01,
+    "unknown_detection_f1": 0.1108,
+    "unknown_auroc_inv_conf": 0.7169,
+    "known_class_false_escalation_pct": 42.77,
+    "unseen_falsely_accepted_as_known_pct": 29.32
+  },
+  "experiment_b": {
+    "protocol": "Experiment B: Retrieval-Assisted Recognition",
+    "held_out_classes": [
+      "RECON-PINGSWEEP",
+      "RECON-PORTSCAN",
+      "SQLINJECTION",
+      "XSS"
+    ],
+    "indexed_records": 234252,
+    "unseen_retrieval_top5_match_pct": 26.89,
+    "unseen_evidence_valid_rate_pct": 39.65,
+    "unseen_classifier_only_recall_pct": 0.0,
+    "unseen_retrieval_assisted_recall_pct": 2.57,
+    "unseen_retrieval_assisted_macro_f1": 0.0143,
+    "per_held_out_class": [
+      {
+        "Class": "RECON-PINGSWEEP",
+        "Test_Support": 302,
+        "ExpA_Unknown_Flagged_Pct": 90.4,
+        "ExpB_Retrieval_Match_Pct": 8.28,
+        "ExpB_Assisted_Recall_Pct": 4.64
+      },
+      {
+        "Class": "RECON-PORTSCAN",
+        "Test_Support": 11962,
+        "ExpA_Unknown_Flagged_Pct": 67.71,
+        "ExpB_Retrieval_Match_Pct": 29.12,
+        "ExpB_Assisted_Recall_Pct": 2.57
+      },
+      {
+        "Class": "SQLINJECTION",
+        "Test_Support": 766,
+        "ExpA_Unknown_Flagged_Pct": 89.16,
+        "ExpB_Retrieval_Match_Pct": 14.75,
+        "ExpB_Assisted_Recall_Pct": 2.61
+      },
+      {
+        "Class": "XSS",
+        "Test_Support": 572,
+        "ExpA_Unknown_Flagged_Pct": 97.55,
+        "ExpB_Retrieval_Match_Pct": 6.47,
+        "ExpB_Assisted_Recall_Pct": 1.57
+      }
+    ]
+  },
+  "elapsed_seconds": 1704.04
+}

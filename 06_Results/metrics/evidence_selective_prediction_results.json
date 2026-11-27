@@ -1,0 +1,78 @@
+{
+  "reference_index_size": 287023,
+  "top_k": 5,
+  "min_cosine_sim_threshold": 0.99441,
+  "validation_threshold_search": [
+    {
+      "tau": 0.5,
+      "val_coverage": 0.63474,
+      "val_accepted_error": 0.09962
+    },
+    {
+      "tau": 0.55,
+      "val_coverage": 0.59893,
+      "val_accepted_error": 0.07739
+    },
+    {
+      "tau": 0.6,
+      "val_coverage": 0.56527,
+      "val_accepted_error": 0.05627
+    },
+    {
+      "tau": 0.65,
+      "val_coverage": 0.54425,
+      "val_accepted_error": 0.04408
+    },
+    {
+      "tau": 0.7,
+      "val_coverage": 0.51982,
+      "val_accepted_error": 0.03096
+    },
+    {
+      "tau": 0.75,
+      "val_coverage": 0.50392,
+      "val_accepted_error": 0.02321
+    },
+    {
+      "tau": 0.8,
+      "val_coverage": 0.48713,
+      "val_accepted_error": 0.01599
+    },
+    {
+      "tau": 0.85,
+      "val_coverage": 0.46834,
+      "val_accepted_error": 0.00958
+    },
+    {
+      "tau": 0.9,
+      "val_coverage": 0.45376,
+      "val_accepted_error": 0.00597
+    },
+    {
+      "tau": 0.95,
+      "val_coverage": 0.43206,
+      "val_accepted_error": 0.00242
+    }
+  ],
+  "test_retrieval_majority_match_rate_pct": 68.84,
+  "test_evidence_valid_rate_pct": 66.63,
+  "ablation_classifier_only": {
+    "policy": "Classifier-Only Confidence Gate",
+    "selected_tau_on_val": 0.65,
+    "test_coverage_pct": 62.55,
+    "test_escalation_rate_pct": 37.45,
+    "accepted_accuracy_pct": 94.05,
+    "accepted_error_pct": 5.95,
+    "accepted_benign_fpr_pct": 4.13
+  },
+  "ablation_evidence_aware": {
+    "policy": "Evidence-Aware Reliability Controller (Val-Selected)",
+    "selected_tau_on_val": 0.65,
+    "test_coverage_pct": 54.23,
+    "test_escalation_rate_pct": 45.77,
+    "accepted_accuracy_pct": 95.56,
+    "accepted_error_pct": 4.44,
+    "accepted_benign_fpr_pct": 3.49
+  },
+  "elapsed_seconds": 647.06
+}

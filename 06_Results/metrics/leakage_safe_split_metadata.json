@@ -1,0 +1,25 @@
+{
+  "random_seed": 42,
+  "closed_set_leakage_safe": {
+    "train_rows": 1700734,
+    "val_rows": 364247,
+    "test_rows": 364986,
+    "train_val_overlap": 0,
+    "train_test_overlap": 0,
+    "val_test_overlap": 0
+  },
+  "open_set_experiments_ab": {
+    "held_out_classes": [
+      "SQLINJECTION",
+      "XSS",
+      "RECON-PINGSWEEP",
+      "RECON-PORTSCAN"
+    ],
+    "os_train_rows": 1635287,
+    "os_val_rows": 350493,
+    "os_test_total_rows": 364986,
+    "os_test_unseen_rows": 13602,
+    "exp_b_permitted_heldout_ref_rows": 62697
+  },
+  "elapsed_seconds": 9.84
+}

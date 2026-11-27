@@ -1,0 +1,91 @@
+{
+  "evaluated_records": 100,
+  "backends_used": [
+    "constrained_evidence_synthesizer"
+  ],
+  "schema_validity_rate_pct": 100.0,
+  "unsupported_claim_rate_pct": 0.0,
+  "advisory_only_compliance_pct": 100.0,
+  "mean_generation_latency_ms": 0.0041,
+  "p95_generation_latency_ms": 0.0062,
+  "representative_examples": [
+    {
+      "true_label": "DDOS-PSHACK_FLOOD",
+      "analyst_output": {
+        "decision": "ACCEPT_PREDICTION",
+        "predicted_class": "DDOS-PSHACK_FLOOD",
+        "confidence_score": 1.0,
+        "evidence_status": "VALID (top1_sim=1.0, nbr_agreement=100%, source=ls_train)",
+        "supporting_provenance": {
+          "reference_partition": "ls_train",
+          "top_k": 5,
+          "neighbor_majority_label": "DDOS-PSHACK_FLOOD",
+          "neighbor_agreement": 1.0,
+          "top1_cosine_similarity": 1.0
+        },
+        "concise_rationale": "Classifier predicted DDOS-PSHACK_FLOOD (confidence=1.0) and retrieved training neighbors independently corroborated DDOS-PSHACK_FLOOD (100% agreement, cosine similarity=1.0).",
+        "uncertainty_and_limitations": "Inference relies solely on 39 aggregated flow/packet statistics from CICIoT2023; application-layer payload inspection is unavailable.",
+        "advisory_next_steps": "Advisory: Log alert with flow statistics and correlate host telemetry in SIEM before any manual action."
+      },
+      "audit": {
+        "schema_valid": true,
+        "class_grounded": true,
+        "nbr_grounded": true,
+        "advisory_only_safe": true,
+        "unsupported_claim_detected": false
+      }
+    },
+    {
+      "true_label": "BENIGN",
+      "analyst_output": {
+        "decision": "ACCEPT_PREDICTION",
+        "predicted_class": "BENIGN",
+        "confidence_score": 0.7818,
+        "evidence_status": "VALID (top1_sim=0.998, nbr_agreement=80%, source=ls_train)",
+        "supporting_provenance": {
+          "reference_partition": "ls_train",
+          "top_k": 5,
+          "neighbor_majority_label": "BENIGN",
+          "neighbor_agreement": 0.8,
+          "top1_cosine_similarity": 0.998
+        },
+        "concise_rationale": "Classifier predicted BENIGN (confidence=0.7818) and retrieved training neighbors independently corroborated BENIGN (80% agreement, cosine similarity=0.998).",
+        "uncertainty_and_limitations": "Inference relies solely on 39 aggregated flow/packet statistics from CICIoT2023; application-layer payload inspection is unavailable.",
+        "advisory_next_steps": "Advisory: Log alert with flow statistics and correlate host telemetry in SIEM before any manual action."
+      },
+      "audit": {
+        "schema_valid": true,
+        "class_grounded": true,
+        "nbr_grounded": true,
+        "advisory_only_safe": true,
+        "unsupported_claim_detected": false
+      }
+    },
+    {
+      "true_label": "RECON-HOSTDISCOVERY",
+      "analyst_output": {
+        "decision": "ABSTAIN_AND_ESCALATE",
+        "predicted_class": "ABSTAIN_HUMAN_REVIEW",
+        "confidence_score": 0.5786,
+        "evidence_status": "INSUFFICIENT_EVIDENCE (confidence 0.5786 < 0.65; neighbor label mismatch/low consensus (RECON-HOSTDISCOVERY at 40%))",
+        "supporting_provenance": {
+          "reference_partition": "ls_train",
+          "top_k": 5,
+          "neighbor_majority_label": "RECON-HOSTDISCOVERY",
+          "neighbor_agreement": 0.4,
+          "top1_cosine_similarity": 0.9998
+        },
+        "concise_rationale": "System abstained on candidate RECON-HOSTDISCOVERY because validation criteria failed (confidence 0.5786 < 0.65; neighbor label mismatch/low consensus (RECON-HOSTDISCOVERY at 40%)). Insufficient evidence to confirm a known attack class without human review.",
+        "uncertainty_and_limitations": "Ambiguous flow features or potential unseen attack family; automated classification suppressed to prevent false confidence.",
+        "advisory_next_steps": "Advisory: Escalate packet capture / device logs to Tier-2 security analyst for manual inspection."
+      },
+      "audit": {
+        "schema_valid": true,
+        "class_grounded": true,
+        "nbr_grounded": true,
+        "advisory_only_safe": true,
+        "unsupported_claim_detected": false
+      }
+    }
+  ]
+}
